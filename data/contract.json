@@ -1,0 +1,36 @@
+{
+  "rtc": {
+    "mod": 256,
+    "ppm": [
+      -800,
+      900
+    ],
+    "ticksPerSec": 8
+  },
+  "main": {
+    "mod": 256,
+    "ppm": [
+      -15,
+      20
+    ],
+    "ticksPerSec": 64
+  },
+  "reference": {
+    "window": [
+      31,
+      43
+    ],
+    "readMs": 400
+  },
+  "capture": {
+    "durationMs": 350,
+    "maxUncertaintyMs": 80,
+    "allowCoarseMs": 350,
+    "nextWakeAt": 49
+  },
+  "availableMs": 600,
+  "backupLoss": [
+    18,
+    22
+  ]
+}

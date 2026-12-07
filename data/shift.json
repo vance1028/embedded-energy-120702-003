@@ -1,0 +1,101 @@
+{
+  "events": [
+    {
+      "at": 5,
+      "device": "sync",
+      "fields": {
+        "rtc": 250,
+        "main": 61,
+        "epoch": 2
+      }
+    },
+    {
+      "at": 12,
+      "device": "sleep",
+      "fields": {
+        "rtc": 34,
+        "main": 120
+      }
+    },
+    {
+      "at": 19,
+      "device": "backup",
+      "fields": {
+        "state": 0
+      }
+    },
+    {
+      "at": 25,
+      "device": "gpio",
+      "fields": {
+        "flag": 1,
+        "rtc": 3
+      }
+    },
+    {
+      "at": 31,
+      "device": "wake",
+      "fields": {
+        "rtc": 50,
+        "main": 0,
+        "epoch": 3
+      }
+    },
+    {
+      "at": 38,
+      "device": "alarm",
+      "fields": {
+        "flag": 1,
+        "scheduled": 49
+      }
+    },
+    {
+      "at": 45,
+      "device": "reference",
+      "fields": {
+        "rtc": 101,
+        "time": [
+          44.8,
+          45.1
+        ]
+      }
+    },
+    {
+      "at": 52,
+      "device": "sample",
+      "fields": {
+        "id": 9,
+        "rtc": 157,
+        "values": [
+          4,
+          8,
+          5
+        ]
+      }
+    }
+  ],
+  "requests": [
+    {
+      "id": "first",
+      "at": 9,
+      "start": 13,
+      "deadline": 29
+    },
+    {
+      "id": "next-ref",
+      "at": 32,
+      "toleranceMs": 80
+    },
+    {
+      "id": "next-capture",
+      "at": 33,
+      "idCode": 9,
+      "acceptCoarse": true
+    },
+    {
+      "id": "query",
+      "at": 51,
+      "capture": 9
+    }
+  ]
+}
