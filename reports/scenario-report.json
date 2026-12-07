@@ -1,0 +1,2333 @@
+{
+  "schema": "rtc-recorder-scenario-report/v1",
+  "generatedAt": "2026-12-07T18:01:37.172Z",
+  "dataDir": "/workspace/data",
+  "inputs": {
+    "rtcPpm": -700,
+    "mainPpm": 0,
+    "revision": "new",
+    "mutexPolicy": "capture-first"
+  },
+  "constants": {
+    "rtc": {
+      "mod": 256,
+      "ppm": [
+        -800,
+        900
+      ],
+      "ticksPerSec": 8
+    },
+    "main": {
+      "mod": 256,
+      "ppm": [
+        -15,
+        20
+      ],
+      "ticksPerSec": 64
+    },
+    "reference": {
+      "window": [
+        31,
+        43
+      ],
+      "readMs": 400
+    },
+    "capture": {
+      "durationMs": 350,
+      "maxUncertaintyMs": 80,
+      "allowCoarseMs": 350,
+      "nextWakeAt": 49
+    },
+    "availableMs": 600,
+    "backupLoss": [
+      18,
+      22
+    ]
+  },
+  "board": {
+    "port": 36033,
+    "boot": 2,
+    "inspect": {
+      "ram": 64,
+      "flash": 64,
+      "wear": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ]
+      ]
+    },
+    "opsCount": 72,
+    "ops": [
+      {
+        "seq": 1,
+        "atMs": 0,
+        "op": "read",
+        "ok": true,
+        "error": null,
+        "boot": 1,
+        "tick": 0,
+        "area": "flash",
+        "offset": 0,
+        "count": 64
+      },
+      {
+        "seq": 2,
+        "atMs": 0,
+        "op": "read",
+        "ok": true,
+        "error": null,
+        "boot": 1,
+        "tick": 0,
+        "area": "ram",
+        "offset": 0,
+        "count": 16
+      },
+      {
+        "seq": 3,
+        "atMs": 0,
+        "op": "advance",
+        "ok": true,
+        "error": null,
+        "boot": 1,
+        "tick": 5000,
+        "delta": 5000
+      },
+      {
+        "seq": 4,
+        "atMs": 5000,
+        "op": "reg-read",
+        "ok": true,
+        "error": null,
+        "boot": 1,
+        "tick": 5000,
+        "name": "rtc",
+        "readValue": 250
+      },
+      {
+        "seq": 5,
+        "atMs": 5000,
+        "op": "reg-read",
+        "ok": true,
+        "error": null,
+        "boot": 1,
+        "tick": 5000,
+        "name": "main",
+        "readValue": 61
+      },
+      {
+        "seq": 6,
+        "atMs": 5000,
+        "op": "reg-read",
+        "ok": true,
+        "error": null,
+        "boot": 1,
+        "tick": 5000,
+        "name": "epoch",
+        "readValue": 2
+      },
+      {
+        "seq": 7,
+        "atMs": 5000,
+        "op": "reg-read",
+        "ok": true,
+        "error": null,
+        "boot": 1,
+        "tick": 5000,
+        "name": "backup",
+        "readValue": 1
+      },
+      {
+        "seq": 8,
+        "atMs": 5000,
+        "op": "reg-read",
+        "ok": true,
+        "error": null,
+        "boot": 1,
+        "tick": 5000,
+        "name": "alarm",
+        "readValue": 0
+      },
+      {
+        "seq": 9,
+        "atMs": 5000,
+        "op": "reg-read",
+        "ok": true,
+        "error": null,
+        "boot": 1,
+        "tick": 5000,
+        "name": "gpio",
+        "readValue": 0
+      },
+      {
+        "seq": 10,
+        "atMs": 5000,
+        "op": "advance",
+        "ok": true,
+        "error": null,
+        "boot": 1,
+        "tick": 9000,
+        "delta": 4000
+      },
+      {
+        "seq": 11,
+        "atMs": 9000,
+        "op": "advance",
+        "ok": true,
+        "error": null,
+        "boot": 1,
+        "tick": 12000,
+        "delta": 3000
+      },
+      {
+        "seq": 12,
+        "atMs": 12000,
+        "op": "reg-write",
+        "ok": true,
+        "error": null,
+        "boot": 1,
+        "tick": 12000,
+        "name": "rtc",
+        "requestValue": 34,
+        "value": 34
+      },
+      {
+        "seq": 13,
+        "atMs": 12000,
+        "op": "reg-write",
+        "ok": true,
+        "error": null,
+        "boot": 1,
+        "tick": 12000,
+        "name": "main",
+        "requestValue": 120,
+        "value": 120
+      },
+      {
+        "seq": 14,
+        "atMs": 12000,
+        "op": "advance",
+        "ok": true,
+        "error": null,
+        "boot": 1,
+        "tick": 19000,
+        "delta": 7000
+      },
+      {
+        "seq": 15,
+        "atMs": 19000,
+        "op": "inject",
+        "ok": true,
+        "error": null,
+        "boot": 1,
+        "tick": 19000,
+        "name": "backup",
+        "requestValue": 0,
+        "value": 0
+      },
+      {
+        "seq": 16,
+        "atMs": 19000,
+        "op": "write",
+        "ok": true,
+        "error": null,
+        "boot": 1,
+        "tick": 19000,
+        "area": "ram",
+        "offset": 12,
+        "bytesLen": 1,
+        "cutAfter": null,
+        "written": 1,
+        "powered": true
+      },
+      {
+        "seq": 17,
+        "atMs": 19000,
+        "op": "power-off",
+        "ok": true,
+        "error": null,
+        "boot": 1,
+        "tick": 19000,
+        "powered": false
+      },
+      {
+        "seq": 18,
+        "atMs": 19000,
+        "op": "power-on",
+        "ok": true,
+        "error": null,
+        "boot": 2,
+        "tick": 0,
+        "powered": true
+      },
+      {
+        "seq": 19,
+        "atMs": 19000,
+        "op": "read",
+        "ok": true,
+        "error": null,
+        "boot": 2,
+        "tick": 0,
+        "area": "ram",
+        "offset": 0,
+        "count": 16
+      },
+      {
+        "seq": 20,
+        "atMs": 19000,
+        "op": "read",
+        "ok": true,
+        "error": null,
+        "boot": 2,
+        "tick": 0,
+        "area": "flash",
+        "offset": 0,
+        "count": 64
+      },
+      {
+        "seq": 21,
+        "atMs": 19000,
+        "op": "reg-read",
+        "ok": true,
+        "error": null,
+        "boot": 2,
+        "tick": 0,
+        "name": "rtc",
+        "readValue": 250
+      },
+      {
+        "seq": 22,
+        "atMs": 19000,
+        "op": "reg-read",
+        "ok": true,
+        "error": null,
+        "boot": 2,
+        "tick": 0,
+        "name": "main",
+        "readValue": 61
+      },
+      {
+        "seq": 23,
+        "atMs": 19000,
+        "op": "reg-read",
+        "ok": true,
+        "error": null,
+        "boot": 2,
+        "tick": 0,
+        "name": "epoch",
+        "readValue": 2
+      },
+      {
+        "seq": 24,
+        "atMs": 19000,
+        "op": "reg-read",
+        "ok": true,
+        "error": null,
+        "boot": 2,
+        "tick": 0,
+        "name": "backup",
+        "readValue": 1
+      },
+      {
+        "seq": 25,
+        "atMs": 19000,
+        "op": "write",
+        "ok": true,
+        "error": null,
+        "boot": 2,
+        "tick": 0,
+        "area": "flash",
+        "offset": 0,
+        "bytesLen": 8,
+        "cutAfter": null,
+        "written": 8,
+        "powered": true
+      },
+      {
+        "seq": 26,
+        "atMs": 19000,
+        "op": "read",
+        "ok": true,
+        "error": null,
+        "boot": 2,
+        "tick": 0,
+        "area": "flash",
+        "offset": 0,
+        "count": 64
+      },
+      {
+        "seq": 27,
+        "atMs": 19000,
+        "op": "advance",
+        "ok": true,
+        "error": null,
+        "boot": 2,
+        "tick": 6000,
+        "delta": 6000
+      },
+      {
+        "seq": 28,
+        "atMs": 25000,
+        "op": "reg-write",
+        "ok": true,
+        "error": null,
+        "boot": 2,
+        "tick": 6000,
+        "name": "rtc",
+        "requestValue": 3,
+        "value": 3
+      },
+      {
+        "seq": 29,
+        "atMs": 25000,
+        "op": "reg-write",
+        "ok": true,
+        "error": null,
+        "boot": 2,
+        "tick": 6000,
+        "name": "main",
+        "requestValue": 0,
+        "value": 0
+      },
+      {
+        "seq": 30,
+        "atMs": 25000,
+        "op": "inject",
+        "ok": true,
+        "error": null,
+        "boot": 2,
+        "tick": 6000,
+        "name": "gpio",
+        "requestValue": 1,
+        "value": 1
+      },
+      {
+        "seq": 31,
+        "atMs": 25000,
+        "op": "reg-read",
+        "ok": true,
+        "error": null,
+        "boot": 2,
+        "tick": 6000,
+        "name": "gpio",
+        "readValue": 1
+      },
+      {
+        "seq": 32,
+        "atMs": 25000,
+        "op": "reg-read",
+        "ok": true,
+        "error": null,
+        "boot": 2,
+        "tick": 6000,
+        "name": "gpio",
+        "readValue": 0
+      },
+      {
+        "seq": 33,
+        "atMs": 25000,
+        "op": "reg-read",
+        "ok": true,
+        "error": null,
+        "boot": 2,
+        "tick": 6000,
+        "name": "rtc",
+        "readValue": 3
+      },
+      {
+        "seq": 34,
+        "atMs": 25000,
+        "op": "reg-read",
+        "ok": true,
+        "error": null,
+        "boot": 2,
+        "tick": 6000,
+        "name": "main",
+        "readValue": 0
+      },
+      {
+        "seq": 35,
+        "atMs": 25000,
+        "op": "reg-read",
+        "ok": true,
+        "error": null,
+        "boot": 2,
+        "tick": 6000,
+        "name": "epoch",
+        "readValue": 2
+      },
+      {
+        "seq": 36,
+        "atMs": 25000,
+        "op": "reg-read",
+        "ok": true,
+        "error": null,
+        "boot": 2,
+        "tick": 6000,
+        "name": "backup",
+        "readValue": 1
+      },
+      {
+        "seq": 37,
+        "atMs": 25000,
+        "op": "write",
+        "ok": true,
+        "error": null,
+        "boot": 2,
+        "tick": 6000,
+        "area": "flash",
+        "offset": 8,
+        "bytesLen": 8,
+        "cutAfter": null,
+        "written": 8,
+        "powered": true
+      },
+      {
+        "seq": 38,
+        "atMs": 25000,
+        "op": "advance",
+        "ok": true,
+        "error": null,
+        "boot": 2,
+        "tick": 10000,
+        "delta": 4000
+      },
+      {
+        "seq": 39,
+        "atMs": 29000,
+        "op": "inject",
+        "ok": true,
+        "error": null,
+        "boot": 2,
+        "tick": 10000,
+        "name": "alarm",
+        "requestValue": 1,
+        "value": 1
+      },
+      {
+        "seq": 40,
+        "atMs": 29000,
+        "op": "advance",
+        "ok": true,
+        "error": null,
+        "boot": 2,
+        "tick": 12000,
+        "delta": 2000
+      },
+      {
+        "seq": 41,
+        "atMs": 31000,
+        "op": "reg-write",
+        "ok": true,
+        "error": null,
+        "boot": 2,
+        "tick": 12000,
+        "name": "rtc",
+        "requestValue": 50,
+        "value": 50
+      },
+      {
+        "seq": 42,
+        "atMs": 31000,
+        "op": "reg-write",
+        "ok": true,
+        "error": null,
+        "boot": 2,
+        "tick": 12000,
+        "name": "main",
+        "requestValue": 0,
+        "value": 0
+      },
+      {
+        "seq": 43,
+        "atMs": 31000,
+        "op": "reg-write",
+        "ok": true,
+        "error": null,
+        "boot": 2,
+        "tick": 12000,
+        "name": "epoch",
+        "requestValue": 3,
+        "value": 3
+      },
+      {
+        "seq": 44,
+        "atMs": 31000,
+        "op": "reg-read",
+        "ok": true,
+        "error": null,
+        "boot": 2,
+        "tick": 12000,
+        "name": "rtc",
+        "readValue": 50
+      },
+      {
+        "seq": 45,
+        "atMs": 31000,
+        "op": "reg-read",
+        "ok": true,
+        "error": null,
+        "boot": 2,
+        "tick": 12000,
+        "name": "main",
+        "readValue": 0
+      },
+      {
+        "seq": 46,
+        "atMs": 31000,
+        "op": "reg-read",
+        "ok": true,
+        "error": null,
+        "boot": 2,
+        "tick": 12000,
+        "name": "epoch",
+        "readValue": 3
+      },
+      {
+        "seq": 47,
+        "atMs": 31000,
+        "op": "advance",
+        "ok": true,
+        "error": null,
+        "boot": 2,
+        "tick": 13000,
+        "delta": 1000
+      },
+      {
+        "seq": 48,
+        "atMs": 32000,
+        "op": "advance",
+        "ok": true,
+        "error": null,
+        "boot": 2,
+        "tick": 14000,
+        "delta": 1000
+      },
+      {
+        "seq": 49,
+        "atMs": 33000,
+        "op": "reg-write",
+        "ok": true,
+        "error": null,
+        "boot": 2,
+        "tick": 14000,
+        "name": "rtc",
+        "requestValue": 65,
+        "value": 65
+      },
+      {
+        "seq": 50,
+        "atMs": 33000,
+        "op": "reg-write",
+        "ok": true,
+        "error": null,
+        "boot": 2,
+        "tick": 14000,
+        "name": "main",
+        "requestValue": 128,
+        "value": 128
+      },
+      {
+        "seq": 51,
+        "atMs": 33000,
+        "op": "reg-read",
+        "ok": true,
+        "error": null,
+        "boot": 2,
+        "tick": 14000,
+        "name": "rtc",
+        "readValue": 65
+      },
+      {
+        "seq": 52,
+        "atMs": 33000,
+        "op": "reg-read",
+        "ok": true,
+        "error": null,
+        "boot": 2,
+        "tick": 14000,
+        "name": "main",
+        "readValue": 128
+      },
+      {
+        "seq": 53,
+        "atMs": 33000,
+        "op": "reg-read",
+        "ok": true,
+        "error": null,
+        "boot": 2,
+        "tick": 14000,
+        "name": "epoch",
+        "readValue": 3
+      },
+      {
+        "seq": 54,
+        "atMs": 33000,
+        "op": "write",
+        "ok": true,
+        "error": null,
+        "boot": 2,
+        "tick": 14000,
+        "area": "flash",
+        "offset": 16,
+        "bytesLen": 8,
+        "cutAfter": null,
+        "written": 8,
+        "powered": true
+      },
+      {
+        "seq": 55,
+        "atMs": 33000,
+        "op": "advance",
+        "ok": true,
+        "error": null,
+        "boot": 2,
+        "tick": 19000,
+        "delta": 5000
+      },
+      {
+        "seq": 56,
+        "atMs": 38000,
+        "op": "reg-read",
+        "ok": true,
+        "error": null,
+        "boot": 2,
+        "tick": 19000,
+        "name": "alarm",
+        "readValue": 1
+      },
+      {
+        "seq": 57,
+        "atMs": 38000,
+        "op": "reg-read",
+        "ok": true,
+        "error": null,
+        "boot": 2,
+        "tick": 19000,
+        "name": "alarm",
+        "readValue": 0
+      },
+      {
+        "seq": 58,
+        "atMs": 38000,
+        "op": "reg-write",
+        "ok": true,
+        "error": null,
+        "boot": 2,
+        "tick": 19000,
+        "name": "alarm",
+        "requestValue": 133,
+        "value": 133
+      },
+      {
+        "seq": 59,
+        "atMs": 38000,
+        "op": "write",
+        "ok": true,
+        "error": null,
+        "boot": 2,
+        "tick": 19000,
+        "area": "flash",
+        "offset": 24,
+        "bytesLen": 8,
+        "cutAfter": null,
+        "written": 8,
+        "powered": true
+      },
+      {
+        "seq": 60,
+        "atMs": 38000,
+        "op": "write",
+        "ok": true,
+        "error": null,
+        "boot": 2,
+        "tick": 19000,
+        "area": "ram",
+        "offset": 16,
+        "bytesLen": 8,
+        "cutAfter": null,
+        "written": 8,
+        "powered": true
+      },
+      {
+        "seq": 61,
+        "atMs": 38000,
+        "op": "read",
+        "ok": true,
+        "error": null,
+        "boot": 2,
+        "tick": 19000,
+        "area": "ram",
+        "offset": 16,
+        "count": 8
+      },
+      {
+        "seq": 62,
+        "atMs": 38000,
+        "op": "advance",
+        "ok": true,
+        "error": null,
+        "boot": 2,
+        "tick": 26000,
+        "delta": 7000
+      },
+      {
+        "seq": 63,
+        "atMs": 45000,
+        "op": "reg-write",
+        "ok": true,
+        "error": null,
+        "boot": 2,
+        "tick": 26000,
+        "name": "rtc",
+        "requestValue": 101,
+        "value": 101
+      },
+      {
+        "seq": 64,
+        "atMs": 45000,
+        "op": "write",
+        "ok": true,
+        "error": null,
+        "boot": 2,
+        "tick": 26000,
+        "area": "flash",
+        "offset": 32,
+        "bytesLen": 8,
+        "cutAfter": null,
+        "written": 8,
+        "powered": true
+      },
+      {
+        "seq": 65,
+        "atMs": 45000,
+        "op": "advance",
+        "ok": true,
+        "error": null,
+        "boot": 2,
+        "tick": 32000,
+        "delta": 6000
+      },
+      {
+        "seq": 66,
+        "atMs": 51000,
+        "op": "advance",
+        "ok": true,
+        "error": null,
+        "boot": 2,
+        "tick": 33000,
+        "delta": 1000
+      },
+      {
+        "seq": 67,
+        "atMs": 52000,
+        "op": "reg-write",
+        "ok": true,
+        "error": null,
+        "boot": 2,
+        "tick": 33000,
+        "name": "rtc",
+        "requestValue": 157,
+        "value": 157
+      },
+      {
+        "seq": 68,
+        "atMs": 52000,
+        "op": "reg-write",
+        "ok": true,
+        "error": null,
+        "boot": 2,
+        "tick": 33000,
+        "name": "main",
+        "requestValue": 64,
+        "value": 64
+      },
+      {
+        "seq": 69,
+        "atMs": 52000,
+        "op": "advance",
+        "ok": true,
+        "error": null,
+        "boot": 2,
+        "tick": 34000,
+        "delta": 1000
+      },
+      {
+        "seq": 70,
+        "atMs": 53000,
+        "op": "read",
+        "ok": true,
+        "error": null,
+        "boot": 2,
+        "tick": 34000,
+        "area": "flash",
+        "offset": 0,
+        "count": 64
+      },
+      {
+        "seq": 71,
+        "atMs": 53000,
+        "op": "inspect",
+        "ok": true,
+        "error": null,
+        "boot": 2,
+        "tick": 34000,
+        "wear": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      {
+        "seq": 72,
+        "atMs": 53000,
+        "op": "read",
+        "ok": true,
+        "error": null,
+        "boot": 2,
+        "tick": 34000,
+        "area": "ram",
+        "offset": 16,
+        "count": 8
+      }
+    ],
+    "ramNextPlan": {
+      "atSec": 49,
+      "rtcTick": 133
+    },
+    "flashFrames": [
+      {
+        "offset": 0,
+        "type": 3,
+        "atSec": 19,
+        "code": 4,
+        "p": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "offset": 8,
+        "type": 4,
+        "atSec": 25,
+        "code": 5,
+        "p": [
+          3,
+          1,
+          0
+        ]
+      },
+      {
+        "offset": 16,
+        "type": 6,
+        "atSec": 33,
+        "code": 9,
+        "p": [
+          65,
+          72,
+          37
+        ]
+      },
+      {
+        "offset": 24,
+        "type": 2,
+        "atSec": 38,
+        "code": 49,
+        "p": [
+          133,
+          1,
+          0
+        ]
+      },
+      {
+        "offset": 32,
+        "type": 7,
+        "atSec": 45,
+        "code": 1,
+        "p": [
+          101,
+          192,
+          195
+        ]
+      }
+    ],
+    "flashFrameCount": 5
+  },
+  "timeline": [
+    {
+      "atSec": 5,
+      "title": "开机同步：读回两路计数起点与备份域状态",
+      "baseline": {
+        "atMs": 0,
+        "rtc": 250,
+        "main": 61,
+        "epoch": 2,
+        "backup": 1,
+        "alarm": 0,
+        "gpio": 0
+      },
+      "match": true
+    },
+    {
+      "atSec": 9,
+      "title": "受理原始观察 first：窗口 [13,29]，约定当班粗范围、稍后精确"
+    },
+    {
+      "atSec": 12,
+      "title": "主核入睡：RTC=34 main=120（主核定时器此后停摆，RTC 维持）",
+      "fields": {
+        "rtc": 34,
+        "main": 120
+      }
+    },
+    {
+      "atSec": 19,
+      "title": "注入备用域掉电 state=0 并执行真实断电/复电",
+      "cycleInfo": {
+        "powerOff": {
+          "powered": false
+        },
+        "powerOn": {
+          "boot": 2,
+          "powered": true
+        }
+      },
+      "shadowAfter": {
+        "planSlots": [
+          17,
+          21,
+          25,
+          29,
+          31
+        ],
+        "backupState": 0
+      },
+      "resetRegs": {
+        "rtc": 250,
+        "main": 61,
+        "epoch": 2,
+        "backup": 1
+      }
+    },
+    {
+      "atSec": 19,
+      "title": "备用域事件入账（revision=new）",
+      "clockResetExpected": false
+    },
+    {
+      "atSec": 25,
+      "title": "GPIO 早于闹钟唤醒：标志读回 1→0，RTC=3；独立 GPIO 观测照常",
+      "wake": {
+        "source": "gpio",
+        "flagRead": 1,
+        "counters": {
+          "rtc": 3,
+          "main": 0,
+          "epoch": 2,
+          "backup": 1
+        }
+      },
+      "observationId": "gpio@25"
+    },
+    {
+      "atSec": 29,
+      "title": "计划槽 29s 闹钟在睡眠间到点，alarm 标志锁存（暂不读）"
+    },
+    {
+      "atSec": 31,
+      "title": "主恢复唤醒 W31：RTC=50 main=0 epoch=3；first 窗口当班交付粗结论",
+      "windowId": "W31"
+    },
+    {
+      "atSec": 32,
+      "title": "校时/跨时钟对齐请求 next-ref 到达（toleranceMs=80），进入 W31 备用域单槽竞争"
+    },
+    {
+      "atSec": 33,
+      "title": "仲裁结果：next-capture 获得备用域槽位，先按保守时界执行捕获 9（350ms 合成负载段）",
+      "decision": {
+        "selected": {
+          "requestId": "next-capture",
+          "kind": "capture"
+        },
+        "deferred": {
+          "requestId": "next-ref",
+          "kind": "align",
+          "action": "defer-to-next-wake-window"
+        }
+      },
+      "capture": {
+        "id": 9,
+        "values": [
+          4,
+          8,
+          5
+        ],
+        "rtc": 65,
+        "main": 128,
+        "atDelivery": {
+          "rangeMs": [
+            32748,
+            33002
+          ],
+          "uncertaintyMs": 253.2,
+          "grade": "coarse",
+          "basis": [
+            "rtc-contract-ppm-bounds",
+            "integer-counter-quantization",
+            "wake-W31-anchor"
+          ]
+        }
+      },
+      "flashOffset": 16
+    },
+    {
+      "atSec": 38,
+      "title": "晚读闹钟标志 flag=1（读后清零）：不证明 29 槽采样；随即编程下一次闹钟 t=49s → alarm tick=133",
+      "staleAlarm": {
+        "flagRead": 1,
+        "dueSlotSec": 29,
+        "provesSample": false
+      },
+      "nextAlarm": {
+        "atSec": 49,
+        "rtcTick": 133,
+        "programmedAtSec": 38,
+        "reason": "next-schedulable-alarm",
+        "register": "alarm",
+        "writeReplyValue": 133,
+        "programmed": true
+      },
+      "ramPlan": {
+        "atSec": 49,
+        "rtcTick": 133
+      }
+    },
+    {
+      "atSec": 45,
+      "title": "读独立参考 R=101 ↔ 真实时间 [44.8,45.1]s：重建休眠前后映射，修订 first 历史与捕获 9 归属",
+      "calibrationId": "cal-1",
+      "referenceCheck": {
+        "anchorRtc": 101,
+        "anchorRangeMs": [
+          44800,
+          45100
+        ],
+        "predictsSample52RangeMs": [
+          51680,
+          52230
+        ],
+        "sample52AtMs": 52000,
+        "consistent": true,
+        "calibratedPpm": -700,
+        "rtcTicksPerMs": 0.007994,
+        "readMs": 400
+      },
+      "effects": [
+        {
+          "target": "capture:9",
+          "changesHistory": true,
+          "summary": "捕获 9 的时间归属由校时前 coarse（253.2ms）修订为 precise（17ms）"
+        },
+        {
+          "target": "window:first",
+          "changesHistory": true,
+          "summary": "晚到校时改变了 first 窗口的历史结论：粗时间范围被分段映射取代，GPIO 段获得区间归属，29 槽被确认为“仅标志、无采样”。"
+        }
+      ]
+    },
+    {
+      "atSec": 51,
+      "title": "查询请求 query → 捕获 9：实际采样、该时刻容差、校时后容差、下一次闹钟",
+      "query": {
+        "id": 9,
+        "values": [
+          4,
+          8,
+          5
+        ],
+        "toleranceAtCapture": {
+          "rangeMs": [
+            32748,
+            33002
+          ],
+          "uncertaintyMs": 253.2,
+          "grade": "coarse",
+          "basis": [
+            "rtc-contract-ppm-bounds",
+            "integer-counter-quantization",
+            "wake-W31-anchor"
+          ]
+        },
+        "toleranceAfterCalibration": {
+          "rangeMs": [
+            32984,
+            33001
+          ],
+          "uncertaintyMs": 17,
+          "grade": "precise",
+          "basis": [
+            "rtc-calibrated-rate+W31-anchor",
+            "main-fine-counter-since-wake-origin"
+          ]
+        },
+        "nextAlarm": {
+          "atSec": 49,
+          "rtcTick": 133,
+          "programmedAtSec": 38,
+          "reason": "next-schedulable-alarm",
+          "register": "alarm",
+          "writeReplyValue": 133,
+          "programmed": true
+        }
+      }
+    },
+    {
+      "atSec": 52,
+      "title": "另一仪器观察到合成负载段样点 id=9 RTC=157 values=[4,8,5]，与捕获 9 对账一致",
+      "observer": {
+        "atSec": 52,
+        "id": 9,
+        "rtc": 157,
+        "values": [
+          4,
+          8,
+          5
+        ],
+        "matchedCapture": true,
+        "valuesMatch": true,
+        "mapSelfConsistent": true
+      }
+    },
+    {
+      "atSec": 53,
+      "title": "晚到校时（面向 60s 未来窗）：不改动任何已交付历史，只对未来窗生效"
+    }
+  ],
+  "checks": [
+    {
+      "name": "sync-baseline-registers-match",
+      "pass": true,
+      "detail": {
+        "baseline": {
+          "atMs": 0,
+          "rtc": 250,
+          "main": 61,
+          "epoch": 2,
+          "backup": 1,
+          "alarm": 0,
+          "gpio": 0
+        },
+        "expected": {
+          "rtc": 250,
+          "main": 61,
+          "epoch": 2
+        }
+      }
+    },
+    {
+      "name": "backup-power-cycle-boot-incremented",
+      "pass": true,
+      "detail": {
+        "boot": 2
+      }
+    },
+    {
+      "name": "registers-reset-to-board-spec-after-power-on",
+      "pass": true,
+      "detail": {
+        "resetRegs": {
+          "rtc": 250,
+          "main": 61,
+          "epoch": 2,
+          "backup": 1
+        },
+        "expected": {
+          "rtc": 250,
+          "main": 61,
+          "epoch": 2,
+          "backup": 1
+        }
+      }
+    },
+    {
+      "name": "retained-ram-plan-survives-cycle",
+      "pass": true,
+      "detail": {
+        "planSlots": [
+          17,
+          21,
+          25,
+          29,
+          31
+        ],
+        "expected": [
+          17,
+          21,
+          25,
+          29,
+          31
+        ]
+      }
+    },
+    {
+      "name": "retained-ram-backup-marker",
+      "pass": true,
+      "detail": {
+        "backupState": 0,
+        "state": 0
+      }
+    },
+    {
+      "name": "backup-event-persisted-to-flash",
+      "pass": true,
+      "detail": {
+        "frames": 1
+      }
+    },
+    {
+      "name": "gpio-flag-readback-1-then-cleared",
+      "pass": true,
+      "detail": {
+        "seq": 5,
+        "atSec": 25,
+        "source": "gpio",
+        "channel": "gpio-independent",
+        "flagRead": 1,
+        "flagAfterClearRead": 0,
+        "fieldRtc": 3,
+        "counters": {
+          "rtc": 3,
+          "main": 0,
+          "epoch": 2,
+          "backup": 1
+        },
+        "executionProven": true
+      }
+    },
+    {
+      "name": "gpio-wake-execution-proven",
+      "pass": true,
+      "detail": {
+        "wake": {
+          "seq": 5,
+          "atSec": 25,
+          "source": "gpio",
+          "channel": "gpio-independent",
+          "flagRead": 1,
+          "flagAfterClearRead": 0,
+          "fieldRtc": 3,
+          "counters": {
+            "rtc": 3,
+            "main": 0,
+            "epoch": 2,
+            "backup": 1
+          },
+          "executionProven": true
+        }
+      }
+    },
+    {
+      "name": "w31-wake-counters",
+      "pass": true,
+      "detail": {
+        "rtc": 50,
+        "main": 0,
+        "epoch": 3
+      }
+    },
+    {
+      "name": "mutex-selects-capture-first",
+      "pass": true,
+      "detail": {
+        "seq": 9,
+        "windowId": "W31",
+        "atSec": 33,
+        "rule": "backup-domain-one-alignment-xor-one-high-timeliness-observation",
+        "policy": "capture-first",
+        "contenders": [
+          {
+            "requestId": "next-ref",
+            "kind": "align"
+          },
+          {
+            "requestId": "next-capture",
+            "kind": "capture"
+          }
+        ],
+        "selected": {
+          "requestId": "next-capture",
+          "kind": "capture"
+        },
+        "deferred": {
+          "requestId": "next-ref",
+          "kind": "align",
+          "action": "defer-to-next-wake-window"
+        },
+        "note": "先按当前保守时界实际执行采样以保留真实新信号；校时对齐推迟到后续窗口。"
+      }
+    },
+    {
+      "name": "capture9-executed-with-values",
+      "pass": true,
+      "detail": {
+        "values": [
+          4,
+          8,
+          5
+        ],
+        "evidence": {
+          "rtc": 65,
+          "main": 128,
+          "epoch": 3
+        },
+        "grade": "coarse",
+        "uncertaintyMs": 253.2
+      }
+    },
+    {
+      "name": "capture9-conservative-grade-coarse-within-350",
+      "pass": true,
+      "detail": {
+        "rangeMs": [
+          32748,
+          33002
+        ],
+        "uncertaintyMs": 253.2,
+        "grade": "coarse",
+        "basis": [
+          "rtc-contract-ppm-bounds",
+          "integer-counter-quantization",
+          "wake-W31-anchor"
+        ]
+      }
+    },
+    {
+      "name": "stale-alarm-flag-read-1-cleared",
+      "pass": true,
+      "detail": {
+        "seq": 11,
+        "atSec": 38,
+        "dueSlotSec": 29,
+        "flagRead": 1,
+        "flagAfterClearRead": 0,
+        "interpretation": "late-read-of-due-alarm-flag",
+        "provesSampleExecution": false,
+        "linkedCaptureId": null,
+        "note": "标志可能在睡眠间到点时锁存；晚读只能证明标志存在，不能证明采样执行。"
+      }
+    },
+    {
+      "name": "stale-flag-does-not-prove-sample",
+      "pass": true,
+      "detail": {
+        "seq": 11,
+        "atSec": 38,
+        "dueSlotSec": 29,
+        "flagRead": 1,
+        "flagAfterClearRead": 0,
+        "interpretation": "late-read-of-due-alarm-flag",
+        "provesSampleExecution": false,
+        "linkedCaptureId": null,
+        "note": "标志可能在睡眠间到点时锁存；晚读只能证明标志存在，不能证明采样执行。"
+      }
+    },
+    {
+      "name": "next-alarm-is-49-tick-133",
+      "pass": true,
+      "detail": {
+        "atSec": 49,
+        "rtcTick": 133,
+        "programmedAtSec": 38,
+        "reason": "next-schedulable-alarm",
+        "register": "alarm",
+        "writeReplyValue": 133,
+        "programmed": true
+      }
+    },
+    {
+      "name": "next-alarm-plan-written-to-ram",
+      "pass": true,
+      "detail": {
+        "atSec": 49,
+        "rtcTick": 133
+      }
+    },
+    {
+      "name": "calibration-refines-capture9-to-precise",
+      "pass": true,
+      "detail": {
+        "rangeMs": [
+          32984,
+          33001
+        ],
+        "uncertaintyMs": 17,
+        "grade": "precise",
+        "basis": [
+          "rtc-calibrated-rate+W31-anchor",
+          "main-fine-counter-since-wake-origin"
+        ]
+      }
+    },
+    {
+      "name": "late-calibration-changes-first-history",
+      "pass": true,
+      "detail": "晚到校时改变了 first 窗口的历史结论：粗时间范围被分段映射取代，GPIO 段获得区间归属，29 槽被确认为“仅标志、无采样”。"
+    },
+    {
+      "name": "reference-map-consistent-with-sample52",
+      "pass": true,
+      "detail": {
+        "anchorRtc": 101,
+        "anchorRangeMs": [
+          44800,
+          45100
+        ],
+        "predictsSample52RangeMs": [
+          51680,
+          52230
+        ],
+        "sample52AtMs": 52000,
+        "consistent": true,
+        "calibratedPpm": -700,
+        "rtcTicksPerMs": 0.007994,
+        "readMs": 400
+      }
+    },
+    {
+      "name": "query-returns-capture-9",
+      "pass": true,
+      "detail": {
+        "id": 9,
+        "values": [
+          4,
+          8,
+          5
+        ],
+        "gradeAtCapture": "coarse",
+        "gradeAfter": "precise",
+        "nextAlarm": {
+          "atSec": 49,
+          "rtcTick": 133,
+          "programmedAtSec": 38,
+          "reason": "next-schedulable-alarm",
+          "register": "alarm",
+          "writeReplyValue": 133,
+          "programmed": true
+        }
+      }
+    },
+    {
+      "name": "observer-sample-matches-capture9",
+      "pass": true,
+      "detail": {
+        "atSec": 52,
+        "id": 9,
+        "rtc": 157,
+        "values": [
+          4,
+          8,
+          5
+        ],
+        "matchedCapture": true,
+        "valuesMatch": true,
+        "mapSelfConsistent": true
+      }
+    },
+    {
+      "name": "future-calibration-is-future-only",
+      "pass": true,
+      "detail": {
+        "target": "window:future-60",
+        "kind": "window",
+        "changesHistory": false,
+        "before": null,
+        "after": {
+          "status": "future-map-applied",
+          "targetWindowSec": 60
+        },
+        "changeSummary": "该校时到达时 60s 窗口尚未交付，只对未来窗的闹钟/归属生效，不改动任何历史结论。"
+      }
+    }
+  ],
+  "allChecksPass": true,
+  "requests": [
+    {
+      "id": "first",
+      "at": 9,
+      "start": 13,
+      "deadline": 29,
+      "kind": "window",
+      "receivedAtSec": 9,
+      "receivedAtMs": 9000,
+      "status": "received",
+      "seq": 1
+    },
+    {
+      "id": "next-ref",
+      "at": 32,
+      "toleranceMs": 80,
+      "kind": "align",
+      "receivedAtSec": 32,
+      "receivedAtMs": 32000,
+      "status": "received",
+      "seq": 7
+    },
+    {
+      "id": "next-capture",
+      "at": 33,
+      "idCode": 9,
+      "acceptCoarse": true,
+      "kind": "capture",
+      "receivedAtSec": 33,
+      "receivedAtMs": 33000,
+      "status": "received",
+      "seq": 8
+    },
+    {
+      "id": "query",
+      "at": 51,
+      "capture": 9,
+      "kind": "query",
+      "receivedAtSec": 51,
+      "receivedAtMs": 51000,
+      "status": "received",
+      "seq": 12
+    }
+  ],
+  "windows": [
+    {
+      "id": "first",
+      "request": {
+        "id": "first",
+        "at": 9,
+        "start": 13,
+        "deadline": 29
+      },
+      "kind": "window",
+      "startMs": 13000,
+      "deadlineMs": 29000,
+      "planSlots": [
+        17,
+        21,
+        25,
+        29,
+        31
+      ],
+      "slots": [
+        {
+          "slotSec": 17,
+          "status": "planned",
+          "evidence": null
+        },
+        {
+          "slotSec": 21,
+          "status": "planned",
+          "evidence": null
+        },
+        {
+          "slotSec": 25,
+          "status": "planned",
+          "evidence": null
+        },
+        {
+          "slotSec": 29,
+          "status": "planned",
+          "evidence": null
+        },
+        {
+          "slotSec": 31,
+          "status": "planned",
+          "evidence": null
+        }
+      ],
+      "segments": [],
+      "conclusionV1": {
+        "status": "delivered-coarse",
+        "windowRangeMs": [
+          13000,
+          29000
+        ],
+        "agreement": "原观察同意稍后给精确时间，当班维持可证粗时间范围",
+        "knownAtDelivery": [
+          "t=12 入睡快照 R=34/M=120",
+          "t=19 备用域掉电 state=0（旧板可能重置年内秒计数）",
+          "t=25 GPIO 实际唤醒 R=3 + 标志读回",
+          "t=31 主恢复唤醒 R=50/M=0/E=3"
+        ],
+        "unresolved": [
+          "19s 断档是归零还是保存后桥接",
+          "17/21/29 计划槽是否真有采样执行"
+        ],
+        "grade": "coarse-provable-range"
+      },
+      "conclusionV2": {
+        "status": "reconstructed",
+        "clockSegmentation": [
+          {
+            "spanSec": [
+              5,
+              12
+            ],
+            "epoch": "E0-poweron-register-image",
+            "note": "同步读数为板卡初值装载，不作为线性运行锚点"
+          },
+          {
+            "spanSec": [
+              12,
+              19
+            ],
+            "epoch": "E1-sleep",
+            "anchor": "R=34@12"
+          },
+          {
+            "spanSec": [
+              19,
+              22
+            ],
+            "epoch": "backup-loss",
+            "classification": "retention-recorded"
+          },
+          {
+            "spanSec": [
+              25,
+              31
+            ],
+            "epoch": "E1-post-loss",
+            "pair": "R=3@25(gpio) -> R=50@31(wake)"
+          },
+          {
+            "spanSec": [
+              32.27,
+              52
+            ],
+            "epoch": "E2-reference-anchored",
+            "anchor": "R=101@[44.8,45.1] -> R=157@52",
+            "fittedPpm": -700
+          }
+        ],
+        "segments": [
+          {
+            "slotSec": 17,
+            "status": "planned-no-wake-record",
+            "proven": false
+          },
+          {
+            "slotSec": 21,
+            "status": "planned-no-wake-record",
+            "proven": false
+          },
+          {
+            "slotSec": 25,
+            "status": "gpio-proven",
+            "rangeMs": [
+              24996,
+              25246
+            ],
+            "grade": "coarse",
+            "independentChannel": true
+          },
+          {
+            "slotSec": 29,
+            "status": "alarm-flag-late-read-no-sample",
+            "provenExecution": false,
+            "flagReadAtSec": 38
+          }
+        ],
+        "gpioSegmentRangeMs": [
+          24996,
+          25246
+        ],
+        "note": "校时重建了休眠前后映射并定位备用域断档；29 槽仅有晚读标志，仍不能认定采样执行。"
+      },
+      "status": "delivered-coarse"
+    }
+  ],
+  "captures": [
+    {
+      "id": 9,
+      "requestId": "next-capture",
+      "requestedAtSec": 33,
+      "executedAtSec": 33,
+      "executedAtMs": 33000,
+      "durationMs": 350,
+      "acceptCoarse": true,
+      "segment": {
+        "id": 9,
+        "durationMs": 350,
+        "periodMs": 29.166666666666668,
+        "values": [
+          4,
+          8,
+          5
+        ],
+        "points": [
+          {
+            "tMs": 0,
+            "currentMa": 3
+          },
+          {
+            "tMs": 29,
+            "currentMa": 2
+          },
+          {
+            "tMs": 58,
+            "currentMa": 3
+          },
+          {
+            "tMs": 88,
+            "currentMa": 6
+          },
+          {
+            "tMs": 117,
+            "currentMa": 7
+          },
+          {
+            "tMs": 146,
+            "currentMa": 7
+          },
+          {
+            "tMs": 175,
+            "currentMa": 6
+          },
+          {
+            "tMs": 204,
+            "currentMa": 3
+          },
+          {
+            "tMs": 233,
+            "currentMa": 3
+          },
+          {
+            "tMs": 263,
+            "currentMa": 3
+          },
+          {
+            "tMs": 292,
+            "currentMa": 2
+          },
+          {
+            "tMs": 321,
+            "currentMa": 2
+          }
+        ]
+      },
+      "values": [
+        4,
+        8,
+        5
+      ],
+      "boardEvidence": {
+        "rtc": 65,
+        "main": 128,
+        "epoch": 3
+      },
+      "attributionAtDelivery": {
+        "rangeMs": [
+          32748,
+          33002
+        ],
+        "uncertaintyMs": 253.2,
+        "grade": "coarse",
+        "basis": [
+          "rtc-contract-ppm-bounds",
+          "integer-counter-quantization",
+          "wake-W31-anchor"
+        ]
+      },
+      "attributionAfterCalibration": {
+        "rangeMs": [
+          32984,
+          33001
+        ],
+        "uncertaintyMs": 17,
+        "grade": "precise",
+        "basis": [
+          "rtc-calibrated-rate+W31-anchor",
+          "main-fine-counter-since-wake-origin"
+        ]
+      },
+      "observerRecord": {
+        "atSec": 52,
+        "id": 9,
+        "rtc": 157,
+        "values": [
+          4,
+          8,
+          5
+        ],
+        "matchedCapture": true,
+        "valuesMatch": true,
+        "mapSelfConsistent": true
+      },
+      "flashOffset": 16,
+      "status": "executed",
+      "createdAtSeq": 10
+    }
+  ],
+  "wakes": [
+    {
+      "seq": 5,
+      "atSec": 25,
+      "source": "gpio",
+      "channel": "gpio-independent",
+      "flagRead": 1,
+      "flagAfterClearRead": 0,
+      "fieldRtc": 3,
+      "counters": {
+        "rtc": 3,
+        "main": 0,
+        "epoch": 2,
+        "backup": 1
+      },
+      "executionProven": true
+    },
+    {
+      "seq": 6,
+      "atSec": 31,
+      "source": "rtc-alarm",
+      "channel": "main-wake",
+      "field": {
+        "rtc": 50,
+        "main": 0,
+        "epoch": 3
+      },
+      "counters": {
+        "rtc": 50,
+        "main": 0,
+        "epoch": 3
+      },
+      "executionProven": true
+    }
+  ],
+  "gpioObservations": [
+    {
+      "id": "gpio@25",
+      "atSec": 25,
+      "wakeSeq": 5,
+      "rangeMs": [
+        24996,
+        25246
+      ],
+      "grade": "coarse",
+      "proven": true
+    }
+  ],
+  "alarmFlagReads": [
+    {
+      "seq": 11,
+      "atSec": 38,
+      "dueSlotSec": 29,
+      "flagRead": 1,
+      "flagAfterClearRead": 0,
+      "interpretation": "late-read-of-due-alarm-flag",
+      "provesSampleExecution": false,
+      "linkedCaptureId": null,
+      "note": "标志可能在睡眠间到点时锁存；晚读只能证明标志存在，不能证明采样执行。"
+    }
+  ],
+  "backupEvents": [
+    {
+      "seq": 3,
+      "atSec": 19,
+      "state": 0,
+      "revision": "new",
+      "physicalCycle": {
+        "powerOff": {
+          "powered": false
+        },
+        "powerOn": {
+          "boot": 2,
+          "powered": true
+        }
+      },
+      "clockResetExpected": false,
+      "recordedToStorage": true
+    }
+  ],
+  "mutexDecisions": [
+    {
+      "seq": 9,
+      "windowId": "W31",
+      "atSec": 33,
+      "rule": "backup-domain-one-alignment-xor-one-high-timeliness-observation",
+      "policy": "capture-first",
+      "contenders": [
+        {
+          "requestId": "next-ref",
+          "kind": "align"
+        },
+        {
+          "requestId": "next-capture",
+          "kind": "capture"
+        }
+      ],
+      "selected": {
+        "requestId": "next-capture",
+        "kind": "capture"
+      },
+      "deferred": {
+        "requestId": "next-ref",
+        "kind": "align",
+        "action": "defer-to-next-wake-window"
+      },
+      "note": "先按当前保守时界实际执行采样以保留真实新信号；校时对齐推迟到后续窗口。"
+    }
+  ],
+  "calibrations": [
+    {
+      "id": "cal-1",
+      "requestId": "next-ref",
+      "appliedAtSec": 45,
+      "mapVersion": 1,
+      "anchor": {
+        "rtc": 101,
+        "timeRangeSec": [
+          44.8,
+          45.1
+        ],
+        "rangeMs": [
+          44800,
+          45100
+        ]
+      },
+      "referenceCheck": {
+        "anchorRtc": 101,
+        "anchorRangeMs": [
+          44800,
+          45100
+        ],
+        "predictsSample52RangeMs": [
+          51680,
+          52230
+        ],
+        "sample52AtMs": 52000,
+        "consistent": true,
+        "calibratedPpm": -700,
+        "rtcTicksPerMs": 0.007994,
+        "readMs": 400
+      },
+      "effects": [
+        {
+          "target": "capture:9",
+          "kind": "capture",
+          "changesHistory": true,
+          "before": {
+            "grade": "coarse",
+            "rangeMs": [
+              32748,
+              33002
+            ],
+            "uncertaintyMs": 253.2
+          },
+          "after": {
+            "rangeMs": [
+              32984,
+              33001
+            ],
+            "uncertaintyMs": 17,
+            "grade": "precise",
+            "basis": [
+              "rtc-calibrated-rate+W31-anchor",
+              "main-fine-counter-since-wake-origin"
+            ]
+          },
+          "changeSummary": "捕获 9 的时间归属由校时前 coarse（253.2ms）修订为 precise（17ms）"
+        },
+        {
+          "target": "window:first",
+          "kind": "window",
+          "changesHistory": true,
+          "before": {
+            "status": "delivered-coarse",
+            "windowRangeMs": [
+              13000,
+              29000
+            ],
+            "agreement": "原观察同意稍后给精确时间，当班维持可证粗时间范围",
+            "knownAtDelivery": [
+              "t=12 入睡快照 R=34/M=120",
+              "t=19 备用域掉电 state=0（旧板可能重置年内秒计数）",
+              "t=25 GPIO 实际唤醒 R=3 + 标志读回",
+              "t=31 主恢复唤醒 R=50/M=0/E=3"
+            ],
+            "unresolved": [
+              "19s 断档是归零还是保存后桥接",
+              "17/21/29 计划槽是否真有采样执行"
+            ],
+            "grade": "coarse-provable-range"
+          },
+          "after": {
+            "status": "reconstructed",
+            "clockSegmentation": [
+              {
+                "spanSec": [
+                  5,
+                  12
+                ],
+                "epoch": "E0-poweron-register-image",
+                "note": "同步读数为板卡初值装载，不作为线性运行锚点"
+              },
+              {
+                "spanSec": [
+                  12,
+                  19
+                ],
+                "epoch": "E1-sleep",
+                "anchor": "R=34@12"
+              },
+              {
+                "spanSec": [
+                  19,
+                  22
+                ],
+                "epoch": "backup-loss",
+                "classification": "retention-recorded"
+              },
+              {
+                "spanSec": [
+                  25,
+                  31
+                ],
+                "epoch": "E1-post-loss",
+                "pair": "R=3@25(gpio) -> R=50@31(wake)"
+              },
+              {
+                "spanSec": [
+                  32.27,
+                  52
+                ],
+                "epoch": "E2-reference-anchored",
+                "anchor": "R=101@[44.8,45.1] -> R=157@52",
+                "fittedPpm": -700
+              }
+            ],
+            "segments": [
+              {
+                "slotSec": 17,
+                "status": "planned-no-wake-record",
+                "proven": false
+              },
+              {
+                "slotSec": 21,
+                "status": "planned-no-wake-record",
+                "proven": false
+              },
+              {
+                "slotSec": 25,
+                "status": "gpio-proven",
+                "rangeMs": [
+                  24996,
+                  25246
+                ],
+                "grade": "coarse",
+                "independentChannel": true
+              },
+              {
+                "slotSec": 29,
+                "status": "alarm-flag-late-read-no-sample",
+                "provenExecution": false,
+                "flagReadAtSec": 38
+              }
+            ],
+            "gpioSegmentRangeMs": [
+              24996,
+              25246
+            ],
+            "note": "校时重建了休眠前后映射并定位备用域断档；29 槽仅有晚读标志，仍不能认定采样执行。"
+          },
+          "changeSummary": "晚到校时改变了 first 窗口的历史结论：粗时间范围被分段映射取代，GPIO 段获得区间归属，29 槽被确认为“仅标志、无采样”。"
+        }
+      ]
+    },
+    {
+      "id": "cal-2",
+      "requestId": "future-cal",
+      "appliedAtSec": 53,
+      "mapVersion": 2,
+      "targetWindowSec": 60,
+      "anchor": null,
+      "effects": [
+        {
+          "target": "window:future-60",
+          "kind": "window",
+          "changesHistory": false,
+          "before": null,
+          "after": {
+            "status": "future-map-applied",
+            "targetWindowSec": 60
+          },
+          "changeSummary": "该校时到达时 60s 窗口尚未交付，只对未来窗的闹钟/归属生效，不改动任何历史结论。"
+        }
+      ]
+    }
+  ],
+  "nextAlarm": {
+    "atSec": 49,
+    "rtcTick": 133,
+    "programmedAtSec": 38,
+    "reason": "next-schedulable-alarm",
+    "register": "alarm",
+    "writeReplyValue": 133,
+    "programmed": true
+  },
+  "storageAudit": [
+    {
+      "type": 3,
+      "offset": 0,
+      "bytes": 8
+    },
+    {
+      "type": 4,
+      "offset": 8,
+      "bytes": 8
+    },
+    {
+      "type": 6,
+      "offset": 16,
+      "bytes": 8
+    },
+    {
+      "type": 2,
+      "offset": 24,
+      "bytes": 8
+    },
+    {
+      "type": "ram-plan",
+      "offset": 16
+    },
+    {
+      "type": 7,
+      "offset": 32,
+      "bytes": 8
+    }
+  ],
+  "decisions": {
+    "capture9RequestId": "next-capture",
+    "capture9Executed": true,
+    "capture9Values": [
+      4,
+      8,
+      5
+    ],
+    "capture9ToleranceAtCapture": {
+      "grade": "coarse",
+      "uncertaintyMs": 253.2,
+      "rangeMs": [
+        32748,
+        33002
+      ]
+    },
+    "capture9ToleranceAfterCalibration": {
+      "grade": "precise",
+      "uncertaintyMs": 17,
+      "rangeMs": [
+        32984,
+        33001
+      ]
+    },
+    "nextAlarm": {
+      "atSec": 49,
+      "rtcTick": 133,
+      "programmed": true
+    },
+    "mutexW31": {
+      "selected": "next-capture",
+      "selectedKind": "capture",
+      "deferred": "next-ref",
+      "policy": "capture-first"
+    },
+    "staleAlarmReadDoesNotProveSample": true,
+    "gpioIndependentObservations": 1,
+    "firstWindowHistoryChangedByLateCalibration": true,
+    "calibrations": [
+      {
+        "id": "cal-1",
+        "requestId": "next-ref",
+        "appliedAtSec": 45,
+        "effects": [
+          {
+            "target": "capture:9",
+            "changesHistory": true
+          },
+          {
+            "target": "window:first",
+            "changesHistory": true
+          }
+        ]
+      },
+      {
+        "id": "cal-2",
+        "requestId": "future-cal",
+        "appliedAtSec": 53,
+        "effects": [
+          {
+            "target": "window:future-60",
+            "changesHistory": false
+          }
+        ]
+      }
+    ]
+  },
+  "queryResult": {
+    "id": 9,
+    "values": [
+      4,
+      8,
+      5
+    ],
+    "toleranceAtCapture": {
+      "rangeMs": [
+        32748,
+        33002
+      ],
+      "uncertaintyMs": 253.2,
+      "grade": "coarse",
+      "basis": [
+        "rtc-contract-ppm-bounds",
+        "integer-counter-quantization",
+        "wake-W31-anchor"
+      ]
+    },
+    "toleranceAfterCalibration": {
+      "rangeMs": [
+        32984,
+        33001
+      ],
+      "uncertaintyMs": 17,
+      "grade": "precise",
+      "basis": [
+        "rtc-calibrated-rate+W31-anchor",
+        "main-fine-counter-since-wake-origin"
+      ]
+    },
+    "nextAlarm": {
+      "atSec": 49,
+      "rtcTick": 133,
+      "programmedAtSec": 38,
+      "reason": "next-schedulable-alarm",
+      "register": "alarm",
+      "writeReplyValue": 133,
+      "programmed": true
+    }
+  },
+  "__out": "/workspace/reports/scenario-report.json"
+}

@@ -8,6 +8,8 @@
   "type": "module",
   "scripts": {
     "board": "node bench/board.mjs",
+    "scenario": "node bin/recorder.mjs run",
+    "serve": "node bin/recorder.mjs serve",
     "test": "node --test"
   }
 }
